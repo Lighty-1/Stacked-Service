@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://coj7rx11hqr33"]
+
+[ext_resource type="Script" uid="uid://cm75kbbayjx5h" path="res://assets/scripts/server.gd" id="1_m3u1i"]
+[ext_resource type="PackedScene" uid="uid://cscm7iho7v1cq" path="res://assets/blender/Server.glb" id="2_wxws4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yf5fn"]
+size = Vector3(0.7, 0.05, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(0.7, 0.4630127, 0.4)
+
+[node name="Server" type="StaticBody3D" unique_id=285838910]
+script = ExtResource("1_m3u1i")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=407157389]
+shape = SubResource("BoxShape3D_yf5fn")
+
+[node name="Serving Tray" parent="." unique_id=581484934 instance=ExtResource("2_wxws4")]
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1146024250]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1434633989]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.20611572, 0)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]

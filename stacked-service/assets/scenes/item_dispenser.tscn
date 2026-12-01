@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://ci357e43oiuwp"]
+
+[ext_resource type="Script" uid="uid://cmx41wj52bfrp" path="res://assets/scripts/item_dispenser.gd" id="1_0wq3s"]
+[ext_resource type="PackedScene" uid="uid://civil4ke062ld" path="res://assets/blender/Dispenser.glb" id="2_cewak"]
+[ext_resource type="Texture2D" uid="uid://c782p3pih5rag" path="res://assets/images/Strawberry.png" id="3_cewak"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dinhu"]
+size = Vector3(0.7799072, 0.9975891, 1.7431641)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(0.43554688, 0.07001953, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yf5fn"]
+size = Vector3(0.43688965, 0.36453247, 0.06325684)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_57qmd"]
+size = Vector3(0.14501953, 0.43878174, 1)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_tc7wg"]
+viewport_path = NodePath("Screen/SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tc7wg"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_tc7wg")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_g4v7s"]
+material = SubResource("StandardMaterial3D_tc7wg")
+size = Vector2(0.88, 0.39)
+orientation = 0
+
+[node name="ItemDispenser" type="StaticBody3D" unique_id=1342096043]
+script = ExtResource("1_0wq3s")
+
+[node name="Dispensers" parent="." unique_id=1448801309 instance=ExtResource("2_cewak")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1276831412]
+transform = Transform3D(0.57, 0, 0, 0, 0.57, 0, 0, 0, 0.57, 0.13348939, -0.23974684, 0)
+shape = SubResource("BoxShape3D_dinhu")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=530698616]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13720703, 0.44506836, 0)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=1215203732]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13665771, 0.22566223, -0.4689209)
+shape = SubResource("BoxShape3D_yf5fn")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="." unique_id=361826837]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.137, 0.226, 0.46863458)
+shape = SubResource("BoxShape3D_yf5fn")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="." unique_id=675808943]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42749023, 0.2602234, 0)
+shape = SubResource("BoxShape3D_57qmd")
+
+[node name="CooldownTimer" type="Timer" parent="." unique_id=661814642]
+one_shot = true
+
+[node name="SpawnPoint" type="Marker3D" parent="." unique_id=473092962]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15601379, 0.24017225, 0)
+
+[node name="Screen" type="MeshInstance3D" parent="." unique_id=1369923833]
+transform = Transform3D(-1, -8.742278e-08, 0, -8.742278e-08, 1, 8.742278e-08, -7.642742e-15, 8.742278e-08, -1, -0.06565708, -0.27587396, 1.9013882e-05)
+material_override = SubResource("StandardMaterial3D_tc7wg")
+mesh = SubResource("PlaneMesh_g4v7s")
+
+[node name="SubViewport" type="SubViewport" parent="Screen" unique_id=449774968]
+size = Vector2i(738, 487)
+
+[node name="NameLabel" type="Label" parent="Screen/SubViewport" unique_id=1219477514]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -156.5
+offset_top = 131.5
+offset_right = 175.5
+offset_bottom = 214.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 60
+text = "ITEM NAME"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Screen/SubViewport" unique_id=560368944]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -308.00006
+offset_top = 10.999999
+offset_right = 1612.0
+offset_bottom = 1091.0
+grow_horizontal = 2
+scale = Vector2(0.3200004, 0.3200004)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("3_cewak")
+
+[connection signal="interacted" from="." to="." method="_on_interacted"]
+[connection signal="timeout" from="CooldownTimer" to="." method="_on_timer_timeout"]

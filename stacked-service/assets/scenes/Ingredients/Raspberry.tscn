@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dyaw0nnjvu1gi"]
+
+[ext_resource type="Script" uid="uid://6da2jisl4n5s" path="res://assets/scripts/item.gd" id="1_0k1qt"]
+[ext_resource type="PackedScene" uid="uid://o1fp308c6bn" path="res://assets/meshes/Ingredients/Raspberry.glb" id="2_bv7pd"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_sa1so"]
+radius = 0.6
+height = 1.2
+
+[node name="Raspberry" type="CharacterBody3D" unique_id=212540164]
+script = ExtResource("1_0k1qt")
+prompt_message = "Pick up"
+object_name = "Raspberry"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1981134141]
+transform = Transform3D(0.205, 0, 0, 0, 0.205, 0, 0, 0, 0.205, 0, 0.0058181733, 0)
+shape = SubResource("CapsuleShape3D_sa1so")
+
+[node name="Ingredients" parent="." unique_id=1556891803 instance=ExtResource("2_bv7pd")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
+
+[connection signal="interacted" from="." to="." method="_on_interacted"]

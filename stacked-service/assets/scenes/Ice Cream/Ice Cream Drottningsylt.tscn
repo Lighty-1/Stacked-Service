@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://oho85boycy3b"]
+
+[ext_resource type="Script" uid="uid://6da2jisl4n5s" path="res://assets/scripts/item.gd" id="1_ws2eg"]
+[ext_resource type="PackedScene" uid="uid://b28okj7kvwf0d" path="res://assets/meshes/Ice Cream/Drottningsylt.glb" id="2_ws2eg"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_ws2eg"]
+height = 1.5
+radius = 0.75
+
+[node name="Drottningsylt" type="CharacterBody3D" unique_id=212540164]
+script = ExtResource("1_ws2eg")
+prompt_message = "Pick up"
+object_name = "Drottningsylt"
+
+[node name="Cup2" parent="." unique_id=421605182 instance=ExtResource("2_ws2eg")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1612494514]
+transform = Transform3D(0.205, 0, 0, 0, 0.205, 0, 0, 0, 0.205, 0, 0.07687647, 0)
+shape = SubResource("CylinderShape3D_ws2eg")
+
+[connection signal="interacted" from="." to="." method="_on_interacted"]

@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://t8ntxot3ktu4"]
+
+[ext_resource type="Script" uid="uid://cu13nm8gbpoeh" path="res://assets/scripts/bin.gd" id="1_yq3hu"]
+[ext_resource type="PackedScene" uid="uid://il2om37p2jfp" path="res://assets/blender/Bin.glb" id="2_ns4uj"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(0.9520508, 0.87976074, 1.0393066)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yf5fn"]
+size = Vector3(0.9580078, 0.44091797, 0.044433594)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kvpfn"]
+size = Vector3(0.67275393, 1, 2.6699219)
+
+[node name="Bin" type="StaticBody3D" unique_id=522303820]
+script = ExtResource("1_yq3hu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=566126476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0010254085, 1.1490723, 0)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="." unique_id=1944061870]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0010254085, -0.5601196, 0)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=745849246]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0010254085, 0.39475447, -0.49780273)
+shape = SubResource("BoxShape3D_yf5fn")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=1378921835]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.37943947, 0.498)
+shape = SubResource("BoxShape3D_yf5fn")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="." unique_id=579165396]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.455, 0.379, 0)
+shape = SubResource("BoxShape3D_yf5fn")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=463444342]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=281643430]
+transform = Transform3D(0.355, 0, 0, 0, 0.355, 0, 0, 0, 0.355, 0.09358618, -0.5, 0)
+shape = SubResource("BoxShape3D_kvpfn")
+
+[node name="Bin2" parent="." unique_id=1489273099 instance=ExtResource("2_ns4uj")]
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]

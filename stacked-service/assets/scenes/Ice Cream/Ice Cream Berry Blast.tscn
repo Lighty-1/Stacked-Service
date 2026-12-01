@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://ymtm6hymaj6j"]
+
+[ext_resource type="Script" uid="uid://6da2jisl4n5s" path="res://assets/scripts/item.gd" id="1_1jncx"]
+[ext_resource type="PackedScene" uid="uid://dqsx13vkwbdjd" path="res://assets/meshes/Ice Cream/Textured Ice Cream Inherited Scene/Berry Blast.tscn" id="2_1jncx"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_1jncx"]
+height = 1.5
+radius = 0.75
+
+[node name="Berry Blast" type="CharacterBody3D" unique_id=212540164]
+script = ExtResource("1_1jncx")
+prompt_message = "Pick up"
+object_name = "Berry Blast"
+
+[node name="Cup2" parent="." unique_id=1098433221 instance=ExtResource("2_1jncx")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1617859306]
+transform = Transform3D(0.205, 0, 0, 0, 0.205, 0, 0, 0, 0.205, 0, 0.07687647, 0)
+shape = SubResource("CylinderShape3D_1jncx")
+
+[connection signal="interacted" from="." to="." method="_on_interacted"]

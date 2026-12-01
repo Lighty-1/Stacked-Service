@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c3aqkg7kkio57"]
+
+[ext_resource type="Script" uid="uid://6da2jisl4n5s" path="res://assets/scripts/item.gd" id="1_7khas"]
+[ext_resource type="PackedScene" uid="uid://b2ih1u2emgvwj" path="res://assets/meshes/Ingredients/Peppermint.glb" id="2_n7tdj"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_oul0s"]
+height = 0.47457886
+radius = 0.8
+
+[node name="Peppermint" type="CharacterBody3D" unique_id=212540164]
+script = ExtResource("1_7khas")
+prompt_message = "Pick up"
+object_name = "Peppermint"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1981134141]
+transform = Transform3D(0.205, 0, 0, 0, 0.205, 0, 0, 0, 0.205, 0, 0.0034815215, 0)
+shape = SubResource("CylinderShape3D_oul0s")
+
+[node name="Ingredients" parent="." unique_id=59832009 instance=ExtResource("2_n7tdj")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
+
+[connection signal="interacted" from="." to="." method="_on_interacted"]

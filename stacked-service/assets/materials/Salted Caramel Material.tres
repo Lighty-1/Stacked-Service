@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dirsrte1fi4ug"]
+
+[ext_resource type="Texture2D" uid="uid://c4lrbbtuoxtsg" path="res://assets/textures/Salted Caramel Diffuse.png" id="1_qupot"]
+
+[resource]
+albedo_texture = ExtResource("1_qupot")

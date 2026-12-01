@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b0rjesrx3af6w"]
+
+[ext_resource type="Script" uid="uid://6da2jisl4n5s" path="res://assets/scripts/item.gd" id="1_cpsjg"]
+[ext_resource type="PackedScene" uid="uid://dtvnwpjqsgpxq" path="res://assets/meshes/Ingredients/Lemon.glb" id="2_jyja7"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_o0rpk"]
+height = 1.810669
+
+[node name="Lemon" type="CharacterBody3D" unique_id=212540164]
+script = ExtResource("1_cpsjg")
+prompt_message = "Pick up"
+object_name = "Lemon"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1981134141]
+transform = Transform3D(0.205, 0, 0, 0, -8.960834e-09, -0.20499998, 0, 0.20499998, -8.960834e-09, 0, 1.1994086e-09, -0.027439237)
+shape = SubResource("CapsuleShape3D_o0rpk")
+
+[node name="Ingredients" parent="." unique_id=1235602646 instance=ExtResource("2_jyja7")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0)
+
+[connection signal="interacted" from="." to="." method="_on_interacted"]

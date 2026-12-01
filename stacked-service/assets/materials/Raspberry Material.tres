@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dxc8drb3pcuxi"]
+
+[ext_resource type="Texture2D" uid="uid://yetngqd5np2d" path="res://assets/textures/Raspberry Diffuse.png" id="1_cfd3t"]
+
+[resource]
+resource_name = "Raspberry Material"
+cull_mode = 2
+albedo_texture = ExtResource("1_cfd3t")
+roughness = 0.5

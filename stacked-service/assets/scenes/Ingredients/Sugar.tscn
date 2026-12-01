@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://btbhj2ta0egdy"]
+
+[ext_resource type="Script" uid="uid://6da2jisl4n5s" path="res://assets/scripts/item.gd" id="1_fdv4c"]
+[ext_resource type="PackedScene" uid="uid://k4c6uwq0w5ry" path="res://assets/meshes/Ingredients/Sugar.glb" id="2_82027"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(1, 1, 0.9)
+
+[node name="Sugar" type="CharacterBody3D" unique_id=212540164]
+script = ExtResource("1_fdv4c")
+prompt_message = "Pick up"
+object_name = "Sugar"
+
+[node name="Ingredients" parent="." unique_id=1301196613 instance=ExtResource("2_82027")]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1981134141]
+transform = Transform3D(0.205, 0, 0, 0, 0.205, 0, 0, 0, 0.205, -0.00063812255, 0.01894348, 0)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[connection signal="interacted" from="." to="." method="_on_interacted"]

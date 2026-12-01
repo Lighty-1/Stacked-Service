@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bij22oycbsyvi"]
+
+[ext_resource type="Texture2D" uid="uid://ghsrsi8i2xcj" path="res://assets/textures/Berry Blast Diffuse.png" id="1_r7loc"]
+
+[resource]
+albedo_texture = ExtResource("1_r7loc")

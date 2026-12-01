@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cd2kiwycduljc"]
+
+[ext_resource type="Texture2D" uid="uid://2c1rgliqq2h7" path="res://assets/textures/Raspberry Liquorice Diffuse.png" id="1_vh4vk"]
+
+[resource]
+albedo_texture = ExtResource("1_vh4vk")

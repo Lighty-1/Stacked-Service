@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cvt3ye4wwntb7"]
+
+[ext_resource type="Script" uid="uid://6da2jisl4n5s" path="res://assets/scripts/item.gd" id="1_18cw8"]
+[ext_resource type="PackedScene" uid="uid://cyc4wf8xao5gl" path="res://assets/meshes/Ingredients/Liquorice.glb" id="2_c2fln"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(1.2, 1.8, 1.2)
+
+[node name="Liquorice" type="CharacterBody3D" unique_id=212540164]
+script = ExtResource("1_18cw8")
+prompt_message = "Pick up"
+object_name = "Liquorice"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1981134141]
+transform = Transform3D(0.205, 0, 0, 0, 0.205, 0, 0, 0, 0.205, -0.0023022462, 0.037220713, -0.008513304)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="Ingredients" parent="." unique_id=1972388800 instance=ExtResource("2_c2fln")]
+transform = Transform3D(12, 0, 0, 0, 12, 0, 0, 0, 12, 0, 0, 0)
+
+[connection signal="interacted" from="." to="." method="_on_interacted"]

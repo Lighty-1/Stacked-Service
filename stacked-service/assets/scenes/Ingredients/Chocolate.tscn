@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bsujt1758tv8"]
+
+[ext_resource type="Script" uid="uid://6da2jisl4n5s" path="res://assets/scripts/item.gd" id="1_1j5y2"]
+[ext_resource type="PackedScene" uid="uid://chsy3bqufoctj" path="res://assets/meshes/Ingredients/Chocolate.glb" id="2_i72tx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(1.2, 0.12150977, 3)
+
+[node name="Chocolate" type="CharacterBody3D" unique_id=212540164]
+script = ExtResource("1_1j5y2")
+prompt_message = "Pick up"
+object_name = "Chocolate"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1981134141]
+transform = Transform3D(0.205, 0, 0, 0, 0.205, 0, 0, 0, 0.205, 0, -0.0013439107, 0)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="Ingredients" parent="." unique_id=2134204618 instance=ExtResource("2_i72tx")]
+transform = Transform3D(3, 0, 0, 0, 4, 0, 0, 0, 3, 0, 0, 0)
+
+[connection signal="interacted" from="." to="." method="_on_interacted"]

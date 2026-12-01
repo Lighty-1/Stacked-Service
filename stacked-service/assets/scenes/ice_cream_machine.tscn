@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://c6x8ox61weqnv"]
+
+[ext_resource type="Script" uid="uid://bp1vakagnacnj" path="res://assets/scripts/ice_cream_machine.gd" id="1_uhijr"]
+[ext_resource type="PackedScene" uid="uid://d2hjuno2woaks" path="res://assets/blender/Ice Cream Machine.glb" id="2_gvr83"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(1, 0.41235352, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y4mfs"]
+size = Vector3(0.47, 1.3443762, 0.3)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_1nx0p"]
+height = 0.2265625
+radius = 0.22
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_fjrip"]
+height = 0.13263671
+radius = 0.31
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_g4v7s"]
+height = 0.16749999
+radius = 0.28271484
+
+[node name="IceCreamMachine" type="StaticBody3D" unique_id=1767581244]
+script = ExtResource("1_uhijr")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1367362413]
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="." unique_id=525188242]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.735, 0.4321881, 0)
+shape = SubResource("BoxShape3D_y4mfs")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=2043009384]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.165, 0.24827877, 0)
+shape = SubResource("CylinderShape3D_1nx0p")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=1636863336]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.165, 0.4337099, 0)
+shape = SubResource("CylinderShape3D_fjrip")
+
+[node name="Marker3D" type="Marker3D" parent="." unique_id=714191800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.66999996, 0, 0)
+
+[node name="Area3D" type="Area3D" parent="." unique_id=261743794]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=401354377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.165, 0.57764775, 0)
+shape = SubResource("CylinderShape3D_g4v7s")
+
+[node name="CooldownTimer" type="Timer" parent="." unique_id=1479408895]
+one_shot = true
+
+[node name="Ice Cream Machine2" parent="." unique_id=1690810859 instance=ExtResource("2_gvr83")]
+transform = Transform3D(1, 0, 0, 0, 0.8, 0, 0, 0, 1, 0, 0, 0)
+
+[connection signal="interacted" from="." to="." method="_on_interacted"]
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
+[connection signal="timeout" from="CooldownTimer" to="." method="_on_cooldown_timer_timeout"]

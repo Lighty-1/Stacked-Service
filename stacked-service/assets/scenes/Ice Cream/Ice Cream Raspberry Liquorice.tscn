@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://be4xt05a47nqj"]
+
+[ext_resource type="Script" uid="uid://6da2jisl4n5s" path="res://assets/scripts/item.gd" id="1_nddx4"]
+[ext_resource type="PackedScene" uid="uid://dj8wp72ecgcjn" path="res://assets/meshes/Ice Cream/Textured Ice Cream Inherited Scene/Raspberry Liquorice.tscn" id="2_nddx4"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_nddx4"]
+height = 1.5
+radius = 0.75
+
+[node name="Raspberry Liquorice" type="CharacterBody3D" unique_id=212540164]
+script = ExtResource("1_nddx4")
+prompt_message = "Pick up"
+object_name = "Raspberry Liquorice"
+
+[node name="Cup2" parent="." unique_id=1098433221 instance=ExtResource("2_nddx4")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1860061507]
+transform = Transform3D(0.205, 0, 0, 0, 0.205, 0, 0, 0, 0.205, 0, 0.07687647, 0)
+shape = SubResource("CylinderShape3D_nddx4")
+
+[connection signal="interacted" from="." to="." method="_on_interacted"]

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bhh5w6f1nuuh8"]
+
+[ext_resource type="Script" uid="uid://s33wi5e3m7o3" path="res://scripts/kill_zone.gd" id="1_kebdr"]
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_g4v7s"]
+
+[node name="KillZone" type="Area3D" unique_id=878484912]
+script = ExtResource("1_kebdr")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=202020067]
+shape = SubResource("WorldBoundaryShape3D_g4v7s")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

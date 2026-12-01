@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b1p0j83r8idfi"]
+
+[ext_resource type="Script" uid="uid://6da2jisl4n5s" path="res://assets/scripts/item.gd" id="1_263d3"]
+[ext_resource type="PackedScene" uid="uid://d1shvbntsiel4" path="res://assets/meshes/Ingredients/Mint.glb" id="2_f14mg"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(1.35, 0.24, 1.8)
+
+[node name="Mint" type="CharacterBody3D" unique_id=212540164]
+script = ExtResource("1_263d3")
+prompt_message = "Pick up"
+object_name = "Mint"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1981134141]
+transform = Transform3D(0.205, 0, 0, 0, 0.205, 0, 0, 0, 0.205, 0, 0, 0.0033908081)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="Ingredients" parent="." unique_id=1283400968 instance=ExtResource("2_f14mg")]
+transform = Transform3D(9, 0, 0, 0, 9, 0, 0, 0, 9, 0, 0, 0)
+
+[connection signal="interacted" from="." to="." method="_on_interacted"]

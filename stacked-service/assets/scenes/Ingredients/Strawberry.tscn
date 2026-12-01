@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cuyioqymlwtlt"]
+
+[ext_resource type="Script" uid="uid://6da2jisl4n5s" path="res://assets/scripts/item.gd" id="1_256rc"]
+[ext_resource type="PackedScene" uid="uid://db52scujw007x" path="res://assets/meshes/Ingredients/Strawberry.glb" id="2_1m115"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_wwaxg"]
+radius = 0.6
+height = 1.5618165
+
+[node name="Strawberry" type="CharacterBody3D" unique_id=212540164]
+script = ExtResource("1_256rc")
+prompt_message = "Pick up"
+object_name = "Strawberry"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1981134141]
+transform = Transform3D(0.205, 0, 0, 0, 0.205, 0, 0, 0, 0.205, 0, 0.0328946, 0)
+shape = SubResource("CapsuleShape3D_wwaxg")
+
+[node name="Ingredients" parent="." unique_id=1275732233 instance=ExtResource("2_1m115")]
+transform = Transform3D(28, 0, 0, 0, 28, 0, 0, 0, 28, 0, 0, 0)
+
+[connection signal="interacted" from="." to="." method="_on_interacted"]

@@ -1,0 +1,439 @@
+[gd_scene format=3 uid="uid://wnaywj3lqbdc"]
+
+[ext_resource type="Script" uid="uid://u1egxlc4km16" path="res://assets/scripts/game_manager.gd" id="1_lnu2h"]
+[ext_resource type="PackedScene" uid="uid://ci1rssjxgmvv0" path="res://assets/scenes/player.tscn" id="1_uwrxv"]
+[ext_resource type="Script" uid="uid://rsg100kfojmo" path="res://assets/scripts/menu.gd" id="2_gee14"]
+[ext_resource type="AudioStream" uid="uid://dh01y54iok2kh" path="res://assets/sound/Space Terror.wav" id="2_jm4ns"]
+[ext_resource type="Texture2D" uid="uid://cshskvdeigki2" path="res://assets/images/gray boi.png" id="2_kp6wo"]
+[ext_resource type="Script" uid="uid://tp3igjoumtvn" path="res://assets/scripts/audio.gd" id="2_tirn6"]
+[ext_resource type="PackedScene" uid="uid://d4gk53uke3awr" path="res://assets/scenes/display.tscn" id="3_0tnpc"]
+[ext_resource type="PackedScene" uid="uid://cuyioqymlwtlt" path="res://assets/scenes/Ingredients/Strawberry.tscn" id="3_6jgpo"]
+[ext_resource type="Texture2D" uid="uid://c782p3pih5rag" path="res://assets/images/Strawberry.png" id="4_i358u"]
+[ext_resource type="PackedScene" uid="uid://t8ntxot3ktu4" path="res://assets/scenes/bin.tscn" id="4_lbhrr"]
+[ext_resource type="PackedScene" uid="uid://cpf6anuj8ab47" path="res://assets/scenes/Ingredients/Syrup.tscn" id="5_dhwyg"]
+[ext_resource type="PackedScene" uid="uid://ci357e43oiuwp" path="res://assets/scenes/item_dispenser.tscn" id="5_iywne"]
+[ext_resource type="Texture2D" uid="uid://binj5ctkh2qdn" path="res://assets/images/Syrup.png" id="5_p2xyf"]
+[ext_resource type="PackedScene" uid="uid://bhh5w6f1nuuh8" path="res://assets/scenes/kill_zone.tscn" id="6_p57ef"]
+[ext_resource type="Texture2D" uid="uid://dwhwhgguges14" path="res://assets/images/Salt.png" id="6_xe33q"]
+[ext_resource type="Texture2D" uid="uid://ckd62if36cdsk" path="res://assets/images/Pear.png" id="7_1q3k2"]
+[ext_resource type="PackedScene" uid="uid://d2h1wgnb11uyd" path="res://assets/scenes/Ingredients/Salt.tscn" id="7_owy6i"]
+[ext_resource type="PackedScene" uid="uid://c6x8ox61weqnv" path="res://assets/scenes/ice_cream_machine.tscn" id="7_u5sy4"]
+[ext_resource type="Texture2D" uid="uid://c7hxkpeb13so1" path="res://assets/images/Mango.png" id="8_4hayi"]
+[ext_resource type="PackedScene" uid="uid://ssjmga6ul6ek" path="res://assets/scenes/Ingredients/Pear.tscn" id="9_d5j1j"]
+[ext_resource type="Texture2D" uid="uid://bshwu2t3hsahl" path="res://assets/images/Liquorice.png" id="9_tcehl"]
+[ext_resource type="PackedScene" uid="uid://coj7rx11hqr33" path="res://assets/scenes/server.tscn" id="9_vtaks"]
+[ext_resource type="Texture2D" uid="uid://culuf5qkoxh42" path="res://assets/images/Black Currant.png" id="10_c7jqk"]
+[ext_resource type="PackedScene" uid="uid://bff0lk2t8o8x8" path="res://assets/scenes/Ingredients/Black Currant.tscn" id="10_xe33q"]
+[ext_resource type="Texture2D" uid="uid://dxqyyjy4lb84m" path="res://assets/images/Vanilla.png" id="11_3sk60"]
+[ext_resource type="PackedScene" uid="uid://bixfb8k33dve0" path="res://assets/scenes/Ingredients/Mango.tscn" id="11_yxkvw"]
+[ext_resource type="Texture2D" uid="uid://blrxs8n1hevjg" path="res://assets/images/Mint.png" id="12_lx1sk"]
+[ext_resource type="PackedScene" uid="uid://dcds6wpcxaeeu" path="res://assets/blender/Ice Cream Parlor.glb" id="12_pkhv0"]
+[ext_resource type="PackedScene" uid="uid://cvt3ye4wwntb7" path="res://assets/scenes/Ingredients/Liquorice.tscn" id="13_8crfe"]
+[ext_resource type="Texture2D" uid="uid://cco7hpgal8pys" path="res://assets/images/Lemon.png" id="13_lbh3r"]
+[ext_resource type="Texture2D" uid="uid://dfjroqdmnqd3d" path="res://assets/images/Raspberry.png" id="14_cxdlj"]
+[ext_resource type="Texture2D" uid="uid://ctmepwqf6h35f" path="res://assets/images/Blueberry.png" id="15_t1xyy"]
+[ext_resource type="Texture2D" uid="uid://b8nmbe7o8ibmv" path="res://assets/images/Ice.png" id="16_v14wt"]
+[ext_resource type="Texture2D" uid="uid://bc4n7bt1ssisi" path="res://assets/images/Sugar.png" id="17_l14xm"]
+[ext_resource type="PackedScene" uid="uid://bh18cstn3s4gq" path="res://assets/scenes/Ingredients/Vanilla.tscn" id="17_m234i"]
+[ext_resource type="Texture2D" uid="uid://b2nrnng4y5gs6" path="res://assets/images/Peppermint.png" id="18_t88ks"]
+[ext_resource type="PackedScene" uid="uid://b1p0j83r8idfi" path="res://assets/scenes/Ingredients/Mint.tscn" id="19_o3adi"]
+[ext_resource type="Texture2D" uid="uid://brbvxshf5oils" path="res://assets/images/Chocolate.png" id="19_wg2kj"]
+[ext_resource type="PackedScene" uid="uid://b0rjesrx3af6w" path="res://assets/scenes/Ingredients/Lemon.tscn" id="21_xhal3"]
+[ext_resource type="PackedScene" uid="uid://dyaw0nnjvu1gi" path="res://assets/scenes/Ingredients/Raspberry.tscn" id="23_6ygr8"]
+[ext_resource type="PackedScene" uid="uid://ca3lu18jt8ymf" path="res://assets/scenes/Ingredients/Blueberry.tscn" id="25_4qp2e"]
+[ext_resource type="PackedScene" uid="uid://c7o1mxic0d788" path="res://assets/scenes/Ingredients/Ice.tscn" id="27_llyis"]
+[ext_resource type="PackedScene" uid="uid://btbhj2ta0egdy" path="res://assets/scenes/Ingredients/Sugar.tscn" id="29_p5rb6"]
+[ext_resource type="PackedScene" uid="uid://c3aqkg7kkio57" path="res://assets/scenes/Ingredients/Peppermint.tscn" id="31_hfhaw"]
+[ext_resource type="PackedScene" uid="uid://bsujt1758tv8" path="res://assets/scenes/Ingredients/Chocolate.tscn" id="33_v4m34"]
+[ext_resource type="PackedScene" uid="uid://gwnykcd0d3mu" path="res://assets/scenes/Ice Cream/Ice Cream Chocolate.tscn" id="36_38xha"]
+[ext_resource type="PackedScene" uid="uid://0o8oeej65ba0" path="res://assets/scenes/Ice Cream/Ice Cream Vanilla.tscn" id="37_kp6wo"]
+[ext_resource type="PackedScene" uid="uid://dqr5wxfmbg0af" path="res://assets/scenes/Ice Cream/Ice Cream Strawberry.tscn" id="38_tirn6"]
+[ext_resource type="PackedScene" uid="uid://3dhpaa45iak" path="res://assets/scenes/Ice Cream/Ice Cream Tiger Treat.tscn" id="39_jm4ns"]
+[ext_resource type="PackedScene" uid="uid://ccq28lkoii31m" path="res://assets/scenes/Ice Cream/Ice Cream Candy Cane.tscn" id="40_spu30"]
+[ext_resource type="PackedScene" uid="uid://dwgto7rka2g6x" path="res://assets/scenes/Ice Cream/Ice Cream Lemon.tscn" id="41_iacyc"]
+[ext_resource type="PackedScene" uid="uid://njjcngp7on3n" path="res://assets/scenes/Ice Cream/Ice Cream Pear.tscn" id="42_jtrxl"]
+[ext_resource type="PackedScene" uid="uid://cqynf0afg6vre" path="res://assets/scenes/Ice Cream/Ice Cream Liquorice.tscn" id="43_8ipem"]
+[ext_resource type="PackedScene" uid="uid://x1lvok7xldb" path="res://assets/scenes/Ice Cream/Ice Cream Raspberry.tscn" id="44_rxx75"]
+[ext_resource type="PackedScene" uid="uid://be4xt05a47nqj" path="res://assets/scenes/Ice Cream/Ice Cream Raspberry Liquorice.tscn" id="45_dq7lt"]
+[ext_resource type="PackedScene" uid="uid://bnaqdefjhd0yq" path="res://assets/scenes/Ice Cream/Ice Cream Blueberry.tscn" id="46_dxrwg"]
+[ext_resource type="PackedScene" uid="uid://fnscbtm5nl41" path="res://assets/scenes/Ice Cream/Ice Cream Sockerdricka.tscn" id="47_cyet7"]
+[ext_resource type="PackedScene" uid="uid://oho85boycy3b" path="res://assets/scenes/Ice Cream/Ice Cream Drottningsylt.tscn" id="48_vd7g2"]
+[ext_resource type="PackedScene" uid="uid://6bd5b8krpo00" path="res://assets/scenes/Ice Cream/Ice Cream Salted Caramel.tscn" id="50_2xraa"]
+[ext_resource type="PackedScene" uid="uid://d0yijgfbhivpm" path="res://assets/scenes/Ice Cream/Ice Cream Mint.tscn" id="51_3y1tg"]
+[ext_resource type="PackedScene" uid="uid://2qvn72rgah73" path="res://assets/scenes/Ice Cream/Ice Cream After Nine.tscn" id="52_6ph3s"]
+[ext_resource type="PackedScene" uid="uid://bb6v8jym6xrrb" path="res://assets/scenes/Ice Cream/Ice Cream Mango.tscn" id="53_vrqsd"]
+[ext_resource type="PackedScene" uid="uid://c7vj7d23ppneu" path="res://assets/scenes/Ice Cream/Ice Cream Black Currant.tscn" id="54_k0fp6"]
+
+[sub_resource type="Gradient" id="Gradient_jm4ns"]
+offsets = PackedFloat32Array(0.003984064, 0.41434264, 0.72908366, 0.936255)
+colors = PackedColorArray(0, 0, 0, 1, 0.05292499, 0.08210886, 0.17499521, 1, 0.09351794, 0.14508554, 0.3092148, 1, 0.62178594, 0.31326234, 0.18623948, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_tirn6"]
+noise_type = 0
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_kp6wo"]
+noise = SubResource("FastNoiseLite_tirn6")
+color_ramp = SubResource("Gradient_jm4ns")
+seamless = true
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_38xha"]
+panorama = SubResource("NoiseTexture2D_kp6wo")
+
+[sub_resource type="Sky" id="Sky_yf5fn"]
+sky_material = SubResource("PanoramaSkyMaterial_38xha")
+
+[sub_resource type="Environment" id="Environment_g4v7s"]
+background_mode = 2
+sky = SubResource("Sky_yf5fn")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(1.868866, 3.3388062, 4.307617)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yf5fn"]
+size = Vector3(5.6974792, 0.22106934, 7.2148438)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_57qmd"]
+size = Vector3(0.7381439, 1.1, 4.9)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d0u6y"]
+size = Vector3(1, 1.1678858, 3.1000001)
+
+[sub_resource type="Curve3D" id="Curve3D_g4v7s"]
+closed = true
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -0.04, 0, 0, 0, 0, 0, 0, 0, 0, -0.055040754, 0, -2, 0, 0, 0, 0, 0, 0, -0.112664595, 0, -2.1834579, 0, 0, 0, 0, 0, 0, -0.2175259, 0, -2.3556645, 0, 0, 0, 0, 0, 0, -0.3218653, 0, -2.4991863, 0, 0, 0, 0, 0, 0, -0.4549427, 0, -2.6236467, 0, 0, 0, 0, 0, 0, -0.6363698, 0, -2.7287786, 0, 0, 0, 0, 0, 0, -0.84219253, 0, -2.7634804, 0, 0, 0, 0, 0, 0, -1.001, 0, -2.7828767, 0, 0, 0, 0, 0, 0, -2.999, 0, -2.783, 0, 0, 0, 0, 0, 0, -3.199, 0, -2.758, 0, 0, 0, 0, 0, 0, -3.3798308, 0, -2.7043798, 0, 0, 0, 0, 0, 0, -3.5566268, 0, -2.5989277, 0, 0, 0, 0, 0, 0, -3.702, 0, -2.485, 0, 0, 0, 0, 0, 0, -3.804383, 0, -2.33276, 0, 0, 0, 0, 0, 0, -3.882, 0, -2.188, 0, 0, 0, 0, 0, 0, -3.943, 0, -2.004, 0, 0, 0, 0, 0, 0, -3.933, 0, 1.962, 0, 0, 0, 0, 0, 0, -3.8749173, 0, 2.1971815, 0, 0, 0, 0, 0, 0, -3.7867725, 0, 2.3519685, 0, 0, 0, 0, 0, 0, -3.6614342, 0, 2.50397, 0, 0, 0, 0, 0, 0, -3.5262449, 0, 2.6179838, 0, 0, 0, 0, 0, 0, -3.3574424, 0, 2.7033622, 0, 0, 0, 0, 0, 0, -3.197189, 0, 2.7550068, 0, 0, 0, 0, 0, 0, -2.996, 0, 2.7647555, 0, 0, 0, 0, 0, 0, -1.0001874, 0, 2.772599, 0, 0, 0, 0, 0, 0, -0.79562855, 0, 2.749395, 0, 0, 0, 0, 0, 0, -0.62598366, 0, 2.6902757, 0, 0, 0, 0, 0, 0, -0.4702594, 0, 2.609768, 0, 0, 0, 0, 0, 0, -0.32220206, 0, 2.4858212, 0, 0, 0, 0, 0, 0, -0.19677566, 0, 2.3259315, 0, 0, 0, 0, 0, 0, -0.11398527, 0, 2.1706352, 0, 0, 0, 0, 0, 0, -0.044294447, 0, 1.9937768),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 33
+
+[node name="Game" type="Node3D" unique_id=1375572850]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1199458458]
+environment = SubResource("Environment_g4v7s")
+
+[node name="Parlor" type="Node" parent="." unique_id=1934307570]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Parlor" unique_id=431651194]
+
+[node name="Center" type="CollisionShape3D" parent="Parlor/StaticBody3D" unique_id=1367643061]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.597489, 1.1694031, 0)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="Floor" type="CollisionShape3D" parent="Parlor/StaticBody3D" unique_id=1138120577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8469086, -0.10614014, 0)
+shape = SubResource("BoxShape3D_yf5fn")
+
+[node name="CounterFront" type="CollisionShape3D" parent="Parlor/StaticBody3D" unique_id=423989749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1454972, 0.65000004, 0)
+shape = SubResource("BoxShape3D_57qmd")
+
+[node name="CounterSide" type="CollisionShape3D" parent="Parlor/StaticBody3D" unique_id=1069544234]
+transform = Transform3D(0.64278764, 0, 0.76604444, 0, 1, 0, -0.76604444, 0, 0.64278764, 0.4, 0.62394285, -3.3)
+shape = SubResource("BoxShape3D_d0u6y")
+
+[node name="CounterSide2" type="CollisionShape3D" parent="Parlor/StaticBody3D" unique_id=166731709]
+transform = Transform3D(0.64278764, 0, -0.76604444, 0, 1, 0, 0.76604444, 0, 0.64278764, 0.4, 0.624, 3.3)
+shape = SubResource("BoxShape3D_d0u6y")
+
+[node name="Light" type="Node" parent="." unique_id=317502322]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Light" unique_id=1382298535]
+transform = Transform3D(-0.17364815, -0.8528686, 0.49240378, 2.7805946e-08, 0.4999999, 0.8660255, -0.9848078, 0.15038373, -0.08682403, 10, 8.4, -10.3)
+shadow_enabled = true
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Light" unique_id=1877235846]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 3.7, 0)
+light_color = Color(0.6819966, 0.77938294, 0.8008432, 1)
+light_energy = 7.381
+spot_angle = 53.780094
+
+[node name="SpotLight3D3" type="SpotLight3D" parent="Light" unique_id=652565807]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1.9732176, 3.7, -2.78)
+light_color = Color(0.6819966, 0.77938294, 0.8008432, 1)
+light_energy = 7.381
+spot_angle = 53.780094
+
+[node name="SpotLight3D4" type="SpotLight3D" parent="Light" unique_id=962027302]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1.973, 3.7, 2.78)
+light_color = Color(0.6819966, 0.77938294, 0.8008432, 1)
+light_energy = 7.381
+spot_angle = 53.780094
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="Light" unique_id=814829245]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -3.8, 3.7, 0)
+light_color = Color(0.6819966, 0.77938294, 0.8008432, 1)
+light_energy = 7.381
+spot_angle = 53.780094
+
+[node name="SpotLight3D5" type="SpotLight3D" parent="Light" unique_id=806496146]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1.4809048, 3.8718154, -2.4565542)
+light_color = Color(0.79503024, 0.7694538, 0.5446892, 1)
+light_energy = 7.381
+spot_angle = 53.780094
+
+[node name="Game Manager" type="Node" parent="." unique_id=1900040034 node_paths=PackedStringArray("player1", "player2", "display", "server", "ui")]
+unique_name_in_owner = true
+script = ExtResource("1_lnu2h")
+PLAYER_SPEED = 5
+player1 = NodePath("Path3D/Player 1/Player")
+player2 = NodePath("Path3D/Player 2/Player")
+display = NodePath("Display")
+server = NodePath("Server")
+ui = NodePath("UI")
+
+[node name="BGM" type="AudioStreamPlayer" parent="Game Manager" unique_id=221628896]
+stream = ExtResource("2_jm4ns")
+volume_db = -8.559
+autoplay = true
+
+[node name="Audio" type="AudioStreamPlayer" parent="Game Manager" unique_id=1498705242]
+unique_name_in_owner = true
+script = ExtResource("2_tirn6")
+
+[node name="UI" type="Control" parent="Game Manager" unique_id=987570931]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="Game Manager/UI" unique_id=1360078814]
+layout_mode = 0
+offset_top = 2.0
+offset_right = 512.0
+offset_bottom = 514.0
+texture = ExtResource("2_kp6wo")
+
+[node name="QuitButton" type="Button" parent="Game Manager/UI" unique_id=235325274]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 46.0
+offset_right = 44.0
+offset_bottom = 54.0
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 64
+text = "Quit"
+
+[node name="ResumeButton" type="Button" parent="Game Manager/UI" unique_id=2062743048]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 167.0
+offset_right = 178.0
+offset_bottom = 263.0
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 64
+text = "Resume"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Game Manager/UI" unique_id=292414852]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 273.0
+offset_right = 293.0
+offset_bottom = 446.0
+text = "Controls:
+A & D - Movement around the rail
+1 & 2 - Switches active player
+E - Interact
+Q - Drop
+Left click - Extend selector"
+
+[node name="Dispensers" type="Node" parent="Game Manager" unique_id=1060922653]
+
+[node name="Strawberry" parent="Game Manager/Dispensers" unique_id=1342096043 instance=ExtResource("5_iywne")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9413896, 1.5, 1.5)
+item = ExtResource("3_6jgpo")
+image = ExtResource("4_i358u")
+prompt_message = "Dispense"
+object_name = "Strawberry"
+
+[node name="Syrup" parent="Game Manager/Dispensers" unique_id=917824789 instance=ExtResource("5_iywne")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9413896, 0.5, 1.5)
+item = ExtResource("5_dhwyg")
+image = ExtResource("5_p2xyf")
+prompt_message = "Dispense"
+object_name = "Syrup"
+
+[node name="Salt" parent="Game Manager/Dispensers" unique_id=2056712798 instance=ExtResource("5_iywne")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9413896, 1.5, 0.5)
+item = ExtResource("7_owy6i")
+image = ExtResource("6_xe33q")
+prompt_message = "Dispense"
+object_name = "Salt"
+
+[node name="Pear" parent="Game Manager/Dispensers" unique_id=522136144 instance=ExtResource("5_iywne")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9413896, 0.5, 0.5)
+item = ExtResource("9_d5j1j")
+image = ExtResource("7_1q3k2")
+prompt_message = "Dispense"
+object_name = "Pear"
+
+[node name="Mango" parent="Game Manager/Dispensers" unique_id=105279173 instance=ExtResource("5_iywne")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9413896, 1.5, -0.5)
+item = ExtResource("11_yxkvw")
+image = ExtResource("8_4hayi")
+prompt_message = "Dispense"
+object_name = "Mango"
+
+[node name="Liquorice" parent="Game Manager/Dispensers" unique_id=310648566 instance=ExtResource("5_iywne")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9413896, 0.5, -0.5)
+item = ExtResource("13_8crfe")
+image = ExtResource("9_tcehl")
+prompt_message = "Dispense"
+object_name = "Liquorice"
+
+[node name="Black Currant" parent="Game Manager/Dispensers" unique_id=1229957550 instance=ExtResource("5_iywne")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9413896, 1.5, -1.5)
+item = ExtResource("10_xe33q")
+image = ExtResource("10_c7jqk")
+prompt_message = "Dispense"
+object_name = "Black Currant"
+
+[node name="Vanilla" parent="Game Manager/Dispensers" unique_id=1889495322 instance=ExtResource("5_iywne")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9413896, 0.5, -1.5)
+item = ExtResource("17_m234i")
+image = ExtResource("11_3sk60")
+prompt_message = "Dispense"
+object_name = "Vanilla"
+
+[node name="Mint" parent="Game Manager/Dispensers" unique_id=1541362324 instance=ExtResource("5_iywne")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4.772846, 1.5, -1.5)
+item = ExtResource("19_o3adi")
+image = ExtResource("12_lx1sk")
+prompt_message = "Dispense"
+object_name = "Mint"
+
+[node name="Lemon" parent="Game Manager/Dispensers" unique_id=1986452752 instance=ExtResource("5_iywne")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4.772846, 0.5, -1.5)
+item = ExtResource("21_xhal3")
+image = ExtResource("13_lbh3r")
+prompt_message = "Dispense"
+object_name = "Lemon"
+
+[node name="Raspberry" parent="Game Manager/Dispensers" unique_id=1385242752 instance=ExtResource("5_iywne")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4.772846, 1.5, -0.5)
+item = ExtResource("23_6ygr8")
+image = ExtResource("14_cxdlj")
+prompt_message = "Dispense"
+object_name = "Raspberry"
+
+[node name="Blueberry" parent="Game Manager/Dispensers" unique_id=248869819 instance=ExtResource("5_iywne")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4.772846, 0.5, -0.5)
+item = ExtResource("25_4qp2e")
+image = ExtResource("15_t1xyy")
+prompt_message = "Dispense"
+object_name = "Blueberry"
+
+[node name="Ice" parent="Game Manager/Dispensers" unique_id=644329773 instance=ExtResource("5_iywne")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4.772846, 1.5, 0.5)
+item = ExtResource("27_llyis")
+image = ExtResource("16_v14wt")
+prompt_message = "Dispense"
+object_name = "Ice"
+
+[node name="Sugar" parent="Game Manager/Dispensers" unique_id=880010251 instance=ExtResource("5_iywne")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4.772846, 0.5, 0.5)
+item = ExtResource("29_p5rb6")
+image = ExtResource("17_l14xm")
+prompt_message = "Dispense"
+object_name = "Sugar"
+
+[node name="Peppermint" parent="Game Manager/Dispensers" unique_id=1935726770 instance=ExtResource("5_iywne")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4.772846, 1.5, 1.5)
+item = ExtResource("31_hfhaw")
+image = ExtResource("18_t88ks")
+prompt_message = "Dispense"
+object_name = "Peppermint"
+
+[node name="Chocolate" parent="Game Manager/Dispensers" unique_id=1143555858 instance=ExtResource("5_iywne")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4.772846, 0.5, 1.5)
+item = ExtResource("33_v4m34")
+image = ExtResource("19_wg2kj")
+prompt_message = "Dispense"
+object_name = "Chocolate"
+
+[node name="Menu" type="Node" parent="Game Manager" unique_id=726427161 node_paths=PackedStringArray("machine")]
+unique_name_in_owner = true
+script = ExtResource("2_gee14")
+machine = NodePath("../IceCreamMachine")
+chocolate_object = ExtResource("36_38xha")
+vanilla_object = ExtResource("37_kp6wo")
+strawberry_object = ExtResource("38_tirn6")
+tiger_treat_object = ExtResource("39_jm4ns")
+candy_cane_object = ExtResource("40_spu30")
+lemon_object = ExtResource("41_iacyc")
+pear_object = ExtResource("42_jtrxl")
+liquorice_object = ExtResource("43_8ipem")
+raspberry_object = ExtResource("44_rxx75")
+raspberry_liquorice_object = ExtResource("45_dq7lt")
+blueberry_object = ExtResource("46_dxrwg")
+sockerdricka_object = ExtResource("47_cyet7")
+drottningsylt_object = ExtResource("48_vd7g2")
+salted_caramel_object = ExtResource("50_2xraa")
+mint_object = ExtResource("51_3y1tg")
+after_nine_object = ExtResource("52_6ph3s")
+mango_object = ExtResource("53_vrqsd")
+black_currant_object = ExtResource("54_k0fp6")
+
+[node name="Menu2" type="Node" parent="Game Manager" unique_id=349905741 node_paths=PackedStringArray("machine")]
+unique_name_in_owner = true
+script = ExtResource("2_gee14")
+machine = NodePath("../IceCreamMachine")
+chocolate_object = ExtResource("36_38xha")
+vanilla_object = ExtResource("37_kp6wo")
+strawberry_object = ExtResource("38_tirn6")
+tiger_treat_object = ExtResource("39_jm4ns")
+candy_cane_object = ExtResource("40_spu30")
+lemon_object = ExtResource("41_iacyc")
+pear_object = ExtResource("42_jtrxl")
+liquorice_object = ExtResource("43_8ipem")
+raspberry_object = ExtResource("44_rxx75")
+raspberry_liquorice_object = ExtResource("45_dq7lt")
+blueberry_object = ExtResource("46_dxrwg")
+sockerdricka_object = ExtResource("47_cyet7")
+drottningsylt_object = ExtResource("48_vd7g2")
+salted_caramel_object = ExtResource("50_2xraa")
+mint_object = ExtResource("51_3y1tg")
+after_nine_object = ExtResource("52_6ph3s")
+mango_object = ExtResource("53_vrqsd")
+black_currant_object = ExtResource("54_k0fp6")
+
+[node name="Display" parent="Game Manager" unique_id=2139853679 instance=ExtResource("3_0tnpc")]
+transform = Transform3D(0.49999997, 0, -0.8660254, 0, 1, 0, 0.8660254, 0, 0.49999997, 2.2, 1.9349841, -2.8999999)
+
+[node name="Bin" parent="Game Manager" unique_id=522303820 instance=ExtResource("4_lbhrr")]
+transform = Transform3D(0.47460037, 0, 0.88020134, 0, 1, 0, -0.88020134, 0, 0.47460037, -4.0000005, 0.90000004, 3.6299999)
+
+[node name="KillZone" parent="Game Manager" unique_id=878484912 instance=ExtResource("6_p57ef")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.2, 0)
+
+[node name="IceCreamMachine" parent="Game Manager" unique_id=1767581244 instance=ExtResource("7_u5sy4")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.1, 1.3827639, 1.7)
+prompt_message = "Ice Cream Maker 5000"
+
+[node name="Server" parent="Game Manager" unique_id=285838910 instance=ExtResource("9_vtaks")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.0634553, 1.2236784, -0.76)
+prompt_message = "Serve"
+
+[node name="Path3D" type="Path3D" parent="Game Manager" unique_id=501056480]
+curve = SubResource("Curve3D_g4v7s")
+
+[node name="Player 1" type="PathFollow3D" parent="Game Manager/Path3D" unique_id=962539204]
+transform = Transform3D(0.9998879, 0, 0.007519616, 0, 0.99997246, 0, -0.007519536, 0, 0.9998985, -0.04, 0, 0)
+rotation_mode = 1
+
+[node name="Player" parent="Game Manager/Path3D/Player 1" unique_id=1230593878 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.75, 0)
+
+[node name="Player 2" type="PathFollow3D" parent="Game Manager/Path3D" unique_id=551682264]
+transform = Transform3D(0.9999087, 0, 0.0075196926, 0, 0.99999684, 0, -0.0075196926, 0, 0.9999087, -0.04, 0, 0)
+rotation_mode = 1
+
+[node name="Player" parent="Game Manager/Path3D/Player 2" unique_id=773985504 instance=ExtResource("1_uwrxv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+
+[node name="Ice Cream Parlor" parent="." unique_id=988757207 instance=ExtResource("12_pkhv0")]
+
+[connection signal="new_order" from="Game Manager" to="Game Manager" method="_on_new_order"]
+[connection signal="finished" from="Game Manager/Audio" to="Game Manager/Audio" method="_on_finished"]
+[connection signal="pressed" from="Game Manager/UI/QuitButton" to="Game Manager" method="_on_quit_button_pressed"]
+[connection signal="pressed" from="Game Manager/UI/ResumeButton" to="Game Manager" method="_on_resume_button_pressed"]
+[connection signal="interacted" from="Game Manager/Server" to="Game Manager" method="_on_server_interacted"]

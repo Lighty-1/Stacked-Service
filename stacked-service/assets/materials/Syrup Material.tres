@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b6p44yqpemf6w"]
+
+[ext_resource type="Texture2D" uid="uid://bjncwj5xaj0f0" path="res://assets/textures/Syrup Diffuse.png" id="1_4b4ap"]
+
+[resource]
+resource_name = "Syrup Material"
+cull_mode = 2
+albedo_texture = ExtResource("1_4b4ap")
+roughness = 0.5

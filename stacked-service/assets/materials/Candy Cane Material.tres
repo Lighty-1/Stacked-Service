@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bcu2olqxqkut0"]
+
+[ext_resource type="Texture2D" uid="uid://b6fxrdb0p0106" path="res://assets/textures/Candy Cane Diffuse.png" id="1_1jd83"]
+
+[resource]
+albedo_texture = ExtResource("1_1jd83")

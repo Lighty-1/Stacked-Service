@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b53ivu3vbsyos"]
+
+[ext_resource type="Script" uid="uid://6da2jisl4n5s" path="res://scripts/item.gd" id="1_mbhtl"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_d0u6y"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+
+[node name="DemoItem" type="CharacterBody3D" unique_id=212540164]
+script = ExtResource("1_mbhtl")
+prompt_message = "Pick up"
+object_name = "Cube"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=707209042]
+transform = Transform3D(0.205, 0, 0, 0, 0.205, 0, 0, 0, 0.205, 0, 0, 0)
+mesh = SubResource("BoxMesh_d0u6y")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1981134141]
+transform = Transform3D(0.205, 0, 0, 0, 0.205, 0, 0, 0, 0.205, 0, 0, 0)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[connection signal="interacted" from="." to="." method="_on_interacted"]

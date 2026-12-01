@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://ssjmga6ul6ek"]
+
+[ext_resource type="Script" uid="uid://6da2jisl4n5s" path="res://assets/scripts/item.gd" id="1_bdsg5"]
+[ext_resource type="PackedScene" uid="uid://c0bnfeyh6asb4" path="res://assets/meshes/Ingredients/Pear.glb" id="2_oul0s"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_f14mg"]
+radius = 0.72
+height = 1.9942774
+
+[node name="Pear" type="CharacterBody3D" unique_id=212540164]
+script = ExtResource("1_bdsg5")
+prompt_message = "Pick up"
+object_name = "Pear"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1981134141]
+transform = Transform3D(0.205, 0, 0, 0, 0.205, 0, 0, 0, 0.205, 0, 0.07458377, 0)
+shape = SubResource("CapsuleShape3D_f14mg")
+
+[node name="Ingredients" parent="." unique_id=1063594112 instance=ExtResource("2_oul0s")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0)
+
+[connection signal="interacted" from="." to="." method="_on_interacted"]

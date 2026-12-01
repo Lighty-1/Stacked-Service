@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://ccq28lkoii31m"]
+
+[ext_resource type="Script" uid="uid://6da2jisl4n5s" path="res://assets/scripts/item.gd" id="1_0rg5w"]
+[ext_resource type="PackedScene" uid="uid://btx4rx2vgv5ph" path="res://assets/meshes/Ice Cream/Textured Ice Cream Inherited Scene/Candy Cane.tscn" id="2_0rg5w"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_0rg5w"]
+height = 1.5
+radius = 0.75
+
+[node name="Candy Cane" type="CharacterBody3D" unique_id=212540164]
+script = ExtResource("1_0rg5w")
+prompt_message = "Pick up"
+object_name = "Candy Cane"
+
+[node name="Cup2" parent="." unique_id=1098433221 instance=ExtResource("2_0rg5w")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1925533670]
+transform = Transform3D(0.205, 0, 0, 0, 0.205, 0, 0, 0, 0.205, 0, 0.07687647, 0)
+shape = SubResource("CylinderShape3D_0rg5w")
+
+[connection signal="interacted" from="." to="." method="_on_interacted"]

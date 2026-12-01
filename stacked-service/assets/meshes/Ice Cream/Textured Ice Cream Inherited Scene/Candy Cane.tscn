@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://btx4rx2vgv5ph"]
+
+[ext_resource type="PackedScene" uid="uid://yoc50hw877xa" path="res://assets/meshes/Ice Cream/Ice Cream.glb" id="1_42v0q"]
+[ext_resource type="Material" uid="uid://bcu2olqxqkut0" path="res://assets/materials/Candy Cane Material.tres" id="2_42v0q"]
+
+[node name="Cup2" unique_id=1098433221 instance=ExtResource("1_42v0q")]
+
+[node name="Ice Cream" parent="." index="1" unique_id=54126641]
+material_override = ExtResource("2_42v0q")

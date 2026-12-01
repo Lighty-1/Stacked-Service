@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://phphylote5no"]
+
+[ext_resource type="Texture2D" uid="uid://dehrrlj4wyry7" path="res://assets/textures/After Nine Diffuse.png" id="1_mmqbf"]
+
+[resource]
+albedo_texture = ExtResource("1_mmqbf")

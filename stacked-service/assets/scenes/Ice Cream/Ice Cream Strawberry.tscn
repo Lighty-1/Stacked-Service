@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dqr5wxfmbg0af"]
+
+[ext_resource type="Script" uid="uid://6da2jisl4n5s" path="res://assets/scripts/item.gd" id="1_348i8"]
+[ext_resource type="PackedScene" uid="uid://cff5h7cpmc4at" path="res://assets/meshes/Ice Cream/Strawberry.glb" id="2_348i8"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_348i8"]
+height = 1.5
+radius = 0.75
+
+[node name="Strawberry" type="CharacterBody3D" unique_id=212540164]
+script = ExtResource("1_348i8")
+prompt_message = "Pick up"
+object_name = "Strawberry Ice Cream"
+
+[node name="Cup2" parent="." unique_id=134218875 instance=ExtResource("2_348i8")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=147741402]
+transform = Transform3D(0.205, 0, 0, 0, 0.205, 0, 0, 0, 0.205, 0, 0.07687647, 0)
+shape = SubResource("CylinderShape3D_348i8")
+
+[connection signal="interacted" from="." to="." method="_on_interacted"]
